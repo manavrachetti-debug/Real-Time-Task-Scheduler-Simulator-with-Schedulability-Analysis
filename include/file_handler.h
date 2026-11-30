@@ -2,6 +2,9 @@
 #define FILE_HANDLER_H
 
 #include "validation.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #define MAX_LINE_LEN 256
 
@@ -17,5 +20,7 @@ StatusCode load_tasks_from_csv(const char *filename, TaskSet *set,
                                int *error_line);
 
 StatusCode save_tasks_to_csv(const char *filename, const TaskSet *set);
-
+#ifdef __cplusplus
+}
+#endif
 #endif

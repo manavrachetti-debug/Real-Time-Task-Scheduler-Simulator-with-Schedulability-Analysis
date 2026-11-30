@@ -4,6 +4,9 @@
 #include "validation.h"
 #include "analysis.h"
 #include "priority_queue.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #define IDLE_TASK_INDEX (-1)
 
@@ -38,5 +41,7 @@ StatusCode simulate_schedule(const TaskSet *set, SchedPolicy policy,
                              SimulationResult *result);
 
 void free_simulation_result(SimulationResult *result);
-
+#ifdef __cplusplus
+}
+#endif
 #endif

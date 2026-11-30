@@ -5,6 +5,9 @@
 #include "validation.h"
 #include "analysis.h"
 #include "scheduler.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #define TIMELINE_ROW_WIDTH 50
 
@@ -27,5 +30,7 @@ StatusCode write_full_report(FILE *out, const TaskSet *set,
 StatusCode save_report_to_file(const char *filename, const TaskSet *set,
                                const SchedAnalysis *analysis,
                                const SimulationResult *result);
-
+#ifdef __cplusplus
+}
+#endif
 #endif

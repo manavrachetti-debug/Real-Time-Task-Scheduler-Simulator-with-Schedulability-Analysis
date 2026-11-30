@@ -2,6 +2,9 @@
 #define PRIORITY_QUEUE_H
 
 #include "validation.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 typedef struct {
     int task_index;
@@ -34,5 +37,7 @@ int pq_is_empty(const PriorityQueue *pq);
 int pq_size(const PriorityQueue *pq);
 
 void pq_free(PriorityQueue *pq);
-
+#ifdef __cplusplus
+}
+#endif
 #endif

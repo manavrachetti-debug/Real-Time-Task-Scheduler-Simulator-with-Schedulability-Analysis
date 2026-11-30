@@ -2,6 +2,9 @@
 #define ANALYSIS_H
 
 #include "validation.h"
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 typedef enum {
     POLICY_RMS = 0,
@@ -34,5 +37,7 @@ StatusCode analyze_schedulability(const TaskSet *set, SchedPolicy policy, SchedA
 const char *policy_name(SchedPolicy policy);
 
 const char *verdict_name(SchedVerdict verdict);
-
+#ifdef __cplusplus
+}
+#endif
 #endif

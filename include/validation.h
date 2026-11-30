@@ -1,6 +1,9 @@
 
 #ifndef VALIDATION_H
 #define VALIDATION_H
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #define MAX_TASKS              20     
 #define MAX_NAME_LEN           32      
@@ -50,5 +53,7 @@ StatusCode validate_task_set(const TaskSet *set);
 StatusCode parse_int_strict(const char *text, int *value);
 
 const char *status_message(StatusCode code);
-
+#ifdef __cplusplus
+}
+#endif
 #endif

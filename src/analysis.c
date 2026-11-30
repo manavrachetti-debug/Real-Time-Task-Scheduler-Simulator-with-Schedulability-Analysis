@@ -3,8 +3,6 @@
 #include <stdlib.h>
 #include "analysis.h"
 
-#define MAX_HYPERPERIOD_MS 100000
-
 int gcd_int(int a, int b) {
     int temp;
 
